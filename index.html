@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Медиа</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="#">
+                    <img src="/assets/svg/glassgo.svg" alt="Glassgo" class="logo-img">
+                </a>
+            </div>
+
+            <nav class="nav">
+                <ul class="nav-list" id="navList">
+                    <!-- Навигация будет сгенерирована через JavaScript -->
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <div class="search">
+                    <input type="text" placeholder="Поиск" class="search-input">
+                    <button class="search-button">
+                        <img src="/assets/svg/zoom.svg" alt="Поиск" class="search-icon">
+                    </button>
+                </div>
+
+                <div class="social-links">
+                    <a href="#" class="social-link">
+                        <img src="/assets/svg/telegram.svg" alt="Telegram" class="social-icon">
+                    </a>
+                    <a href="#" class="social-link">
+                        <img src="/assets/svg/yandex.svg" alt="Дзен" class="social-icon">
+                    </a>
+                    <a href="#" class="social-link">
+                        <img src="/assets/svg/vk.svg" alt="VK" class="social-icon">
+                    </a>
+                </div>
+            </div>
+
+            <button class="burger" id="burger">
+                <img src="/assets/svg/burger.svg" alt="">
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-content">
+            <ul class="mobile-nav-list" id="mobileNavList">
+            </ul>
+        </div>
+    </div>
+
+    <main>
+        <!-- Блог -->
+        <section class="section blog-section">
+            <div class="blog-section-title">Медиа</div>
+            <div class="container">
+                <h2 class="section-title">Блог</h2>
+                <div class="blog-grid" id="blogGrid">
+                </div>
+            </div>
+        </section>
+
+        <!-- Новости  -->
+        <section class="section news-section">
+            <div class="container">
+                <h2 class="section-title">Новости</h2>
+                <div class="news-grid" id="newsGrid">
+                </div>
+
+                <div class="section-action">
+                    <a href="#" class="btn">Смотреть все</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-logo">
+                    <img src="/assets/svg/glassgo.svg"></img>
+                </div>
+
+                <div class="footer-columns">
+                    <div class="footer-column">
+                        <h4 class="footer-column-title">Компания</h4>
+                        <ul class="footer-links">
+                            <li><a href="#">О нас</a></li>
+                            <li><a href="#">Команда</a></li>
+                            <li><a href="#">Карьера</a></li>
+                            <li><a href="#">Партнеры</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4 class="footer-column-title">Продукты</h4>
+                        <ul class="footer-links">
+                            <li><a href="#">Услуги</a></li>
+                            <li><a href="#">Решения</a></li>
+                            <li><a href="#">Технологии</a></li>
+                            <li><a href="#">Поддержка</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4 class="footer-column-title">Ресурсы</h4>
+                        <ul class="footer-links">
+                            <li><a href="#">Блог</a></li>
+                            <li><a href="#">Новости</a></li>
+                            <li><a href="#">Документация</a></li>
+                            <li><a href="#">FAQ</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4 class="footer-column-title">Контакты</h4>
+                        <div class="footer-contacts">
+                            <p>+7 (988) 88-88-888</p>
+                            <p>glassgopr@mail.ru</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-social">
+                    <a href="#" class="social-link">FB</a>
+                    <a href="#" class="social-link">VK</a>
+                    <a href="#" class="social-link">IG</a>
+                    <a href="#" class="social-link">YT</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-bottom-links">
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Пользовательское соглашение</a>
+                </div>
+                <div class="footer-copyright">
+                    &copy;  © 2024 GlassGo
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
